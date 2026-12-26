@@ -3,10 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="รวม 10 เมนูซอสคลิก พร้อมส่วนผสมและวิธีทำ">
+<meta name="theme-color" content="#121110">
 <title>10 เมนูซอสคลิก</title>
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#171513;color:#f8ebd3;font:18px system-ui,sans-serif;text-align:center}main{padding:2rem}a{display:inline-block;background:#e3c487;color:#201911;padding:.7rem 1.5rem;border-radius:.4rem;font-weight:bold}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f0d596;--warm:#fff3dd;--line:#b9945566}
+body{margin:0;background:#161514 url('./menu-assets/ebony.webp') center top/680px auto repeat;color:var(--warm);font:1rem/1.65 'Leelawadee UI',Tahoma,system-ui,sans-serif}
+.wrap{width:min(100% - 2rem,54rem);margin-inline:auto}
+header{display:grid;justify-items:center;padding:1rem 0 1.7rem;gap:.45rem;text-align:center}
+.logo{width:88px;height:66px;overflow:hidden;position:relative;mix-blend-mode:lighten}
+.logo img{width:103px;height:103px;position:absolute;left:-7px;top:-18px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.38rem,4vw,2.1rem);line-height:1.24;color:var(--gold)}
+.pdf{color:var(--gold);font-size:.89rem;text-underline-offset:.25em}
+.menu{padding:1rem 0 2.5rem;border-top:1px solid var(--line);scroll-margin-top:1rem}
+.hero{position:relative;display:grid;justify-items:center;padding:.7rem 0 1rem}
+.menu-title{position:relative;z-index:1;text-align:center;isolation:isolate;margin:0 0 clamp(-2.5rem,-5vw,-1rem);max-width:100%;padding-inline:.3rem}
+.menu-title:before{content:"";position:absolute;z-index:-1;inset:-10px -12px -18px;background:radial-gradient(ellipse,#120c08cf,#120c0866 50%,transparent 74%);pointer-events:none}
+.menu-title h2{font-size:clamp(1.46rem,4.2vw,2.8rem);letter-spacing:-.02em;line-height:1.3;color:var(--gold);text-shadow:0 2px 6px #090603,0 4px 20px #090603}
+.menu-title p{font-size:.92rem;color:#f7e4bd;text-shadow:0 2px 6px #000;margin-top:.25rem}
+.dish{display:block;width:min(100%,37rem);height:auto;filter:drop-shadow(0 12px 13px #0008)}
+.recipe{display:grid;gap:1.3rem 1.75rem;padding:1.1rem 0 0;border-top:1px solid var(--line)}
+.recipe h3{color:var(--gold);font-size:1.22rem;line-height:1.35;margin:0 0 .65rem}
+.recipe ul,.recipe ol{padding-inline-start:1.45em;margin:0}
+.recipe li{padding-inline-start:.15em;margin:.17rem 0}
+.recipe li::marker{color:#e9c37d}
+.steps li{padding:.05rem 0 .42rem .2rem}
+.steps li+li{border-top:1px solid #b9945529;padding-top:.36rem}
+@media(min-width:42rem){.recipe{grid-template-columns: minmax(0,2fr) minmax(0,3fr)}.steps{border-left:1px solid var(--line);padding-left:1.6rem}}
+footer{text-align:center;border-top:1px solid var(--line);padding:1.5rem 0 2.5rem}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:.3rem}
 </style>
 </head>
-<body><main><h1>10 เมนูซอสคลิก</h1><a href="./CLIK_Sauce_10_Recipes.pdf">เปิดอ่าน PDF</a></main></body>
-</html>
+<body><div class="wrap">
+<header><div class="logo"><img alt="CLIK" src="./menu-assets/clik-logo.png" width="103" height="103"></div>
+<h1>10 เมนูซอสคลิก</h1><a class="pdf" href="./CLIK_Sauce_10_Recipes.pdf" download>ดาวน์โหลด PDF</a></header>
+<main><article class="menu" id="menu-1" aria-labelledby="menu-1-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-1-title">เต้าหู้หลอดทอดคลุกซอสคลิก</h2></div>
+<img class="dish" src="./menu-assets/dish-01.webp" width="848" height="850" alt="เต้าหู้หลอดทอดคลุกซอสคลิก" fetchpriority="high" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>เต้าหู้หลอดไข่ 1–2 หลอด</li><li>แป้งทอดกรอบ 3 ช้อนโต๊ะ</li><li>ซอสคลิก 2 ช้อนโต๊ะ</li><li>น้ำสะอาด 1 ช้อนโต๊ะ</li><li>น้ำมันสำหรับทอด</li><li>ต้นหอมซอย</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>หั่นเต้าหู้แล้วคลุกแป้งทอดกรอบ</li><li>ทอดในน้ำมันร้อนจนเหลืองทองกรอบ แล้วพักให้สะเด็ดน้ำมัน</li><li>เคี่ยวซอสคลิกกับน้ำด้วยไฟอ่อนให้เหนียวข้น</li><li>คลุกเต้าหู้กับซอสเบา ๆ ให้ทั่ว</li><li>โรยต้นหอมซอยแล้วเสิร์ฟ</li></ol></section></div></article>
+<article class="menu" id="menu-2" aria-labelledby="menu-2-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-2-title">สปาเกตตีขี้เมาทะเลซอสคลิก</h2></div>
+<img class="dish" src="./menu-assets/dish-02.webp" width="841" height="850" alt="สปาเกตตีขี้เมาทะเลซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>เส้นสปาเกตตี 100 กรัม</li><li>กุ้งสดและปลาหมึก 150 กรัม</li><li>ซอสคลิก 2.5–3 ช้อนโต๊ะ</li><li>กระเทียมสับ 1 ช้อนโต๊ะ</li><li>พริกขี้หนูตำ</li><li>ใบกะเพรา 1 กำมือ</li><li>พริกไทยอ่อน</li><li>น้ำมันพืช</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>ผัดกระเทียมและพริกให้หอม</li><li>ผัดกุ้งและปลาหมึกพอสุก</li><li>ใส่ซอสคลิกแล้วผัดให้เดือดหอม</li><li>ใส่เส้นสปาเกตตีแล้วคลุกด้วยไฟแรงให้ทั่ว</li><li>ใส่ใบกะเพราและพริกไทยอ่อน ผัดเร็ว ๆ แล้วตักเสิร์ฟร้อน ๆ</li></ol></section></div></article>
+<article class="menu" id="menu-3" aria-labelledby="menu-3-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-3-title">ขนมจีบและเกี๊ยวทอดราดซอสคลิก</h2></div>
+<img class="dish" src="./menu-assets/dish-03.webp" width="836" height="850" alt="ขนมจีบและเกี๊ยวทอดราดซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>ขนมจีบ 5–8 ลูก</li><li>เกี๊ยวทอด 5–8 แผ่น</li><li>ซอสคลิก 2 ช้อนโต๊ะ</li><li>น้ำสะอาด 1 ช้อนโต๊ะ</li><li>กระเทียมเจียว</li><li>ผักชี</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>นึ่งหรืออุ่นขนมจีบและเกี๊ยว</li><li>เคี่ยวซอสคลิกกับน้ำให้ร้อนและข้น</li><li>ราดซอส แล้วโรยกระเทียมเจียวและผักชี</li></ol></section></div></article>
+<article class="menu" id="menu-4" aria-labelledby="menu-4-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-4-title">ข้าวแมวคลุกซอสคลิก</h2></div>
+<img class="dish" src="./menu-assets/dish-04.webp" width="842" height="850" alt="ข้าวแมวคลุกซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>ข้าวสวย 1 ถ้วย</li><li>ปลาทูทอดแกะก้าง 1 ตัว</li><li>ซอสคลิก 1.5–2 ช้อนโต๊ะ</li><li>หอมแดง</li><li>พริกซอย</li><li>ต้นหอม</li><li>ผักชี</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>คลุกข้าวสวย ปลาทูแกะก้าง หอมแดง พริก และซอสคลิกให้เข้ากัน</li><li>โรยต้นหอมและผักชีแล้วเสิร์ฟ</li></ol></section></div></article>
+<article class="menu" id="menu-5" aria-labelledby="menu-5-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-5-title">ข้าวผัดซอสคลิก</h2></div>
+<img class="dish" src="./menu-assets/dish-05.webp" width="844" height="850" alt="ข้าวผัดซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>ข้าวสวย 1 จาน</li><li>ไข่ไก่ 1–2 ฟอง</li><li>เนื้อสัตว์ 50–80 กรัม</li><li>ซอสคลิก 1.5–2 ช้อนโต๊ะ</li><li>กระเทียมสับ</li><li>หอมใหญ่</li><li>ต้นหอม</li><li>น้ำมันพืช</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>เจียวไข่และผัดเนื้อสัตว์กับกระเทียม</li><li>ใส่ข้าวแล้วผัดด้วยไฟแรง เติมซอสคลิก หอมใหญ่ และต้นหอม ผัดให้ซอสเคลือบทั่ว</li></ol></section></div></article>
+<article class="menu" id="menu-6" aria-labelledby="menu-6-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-6-title">ก๋วยเตี๋ยวคลุกซอสคลิก</h2></div>
+<img class="dish" src="./menu-assets/dish-06.webp" width="832" height="850" alt="ก๋วยเตี๋ยวคลุกซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>เส้นก๋วยเตี๋ยว 1 ก้อน</li><li>เนื้อสัตว์ลวก 80 กรัม</li><li>ผักลวก</li><li>ซอสคลิก 2–2.5 ช้อนโต๊ะ</li><li>กระเทียมเจียว</li><li>ถั่วลิสงคั่ว</li><li>ผักชี</li><li>ต้นหอม</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>ลวกเส้นและผัก แล้วพักให้สะเด็ดน้ำ</li><li>คลุกซอสคลิกขณะเส้นยังร้อน</li><li>วางเครื่องเคียง แล้วโรยกระเทียมเจียว ถั่วลิสงคั่ว ผักชี และต้นหอม</li></ol></section></div></article>
+<article class="menu" id="menu-7" aria-labelledby="menu-7-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-7-title">ไก่ทอดคลุกซอสคลิก</h2><p>สูตรไก่กรอบเคลือบซอส</p></div>
+<img class="dish" src="./menu-assets/dish-07.webp" width="844" height="850" alt="ไก่ทอดคลุกซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>เนื้อไก่ (สะโพกหรือปีกกลาง) 250 กรัม</li><li>แป้งทอดกรอบ 3 ช้อนโต๊ะ</li><li>น้ำเย็นจัด (สำหรับผสมแป้ง)</li><li>ซอสคลิก 2.5–3 ช้อนโต๊ะ</li><li>น้ำมันพืชสำหรับทอด</li><li>งาขาวคั่วหรือต้นหอมซอย (สำหรับโรยหน้า)</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>ผสมแป้งทอดกรอบกับน้ำเย็นจัด คลุกไก่แล้วทอดจนเหลืองกรอบ ตักพักไว้</li><li>เคี่ยวซอสคลิกในกระทะด้วยไฟกลางจนเริ่มเดือดและข้นเหนียว</li><li>นำไก่ลงคลุกกับซอสอย่างรวดเร็วให้เคลือบทั่ว</li><li>ตักใส่จาน โรยงาขาวคั่วหรือต้นหอมซอย</li></ol></section></div></article>
+<article class="menu" id="menu-8" aria-labelledby="menu-8-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-8-title">ข้าวผัดกะเพราหมูสับซอสคลิก</h2><p>ไข่ทอดขอบกรอบ</p></div>
+<img class="dish" src="./menu-assets/dish-08.webp" width="830" height="850" alt="ข้าวผัดกะเพราหมูสับซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>วัตถุดิบ</h3><ul><li>ข้าวสวย 1 ถ้วย (แช่เย็นจะดีมาก)</li><li>หมูสับ 100 กรัม</li><li>ใบกะเพราเด็ด 1 กำมือใหญ่</li><li>ซอสคลิก 2 ช้อนโต๊ะ (ใช้ปรุงหลัก)</li><li>กระเทียมสับและพริกขี้หนูตำ ตามชอบ</li><li>ไข่ไก่ 1–2 ฟอง</li><li>น้ำมันพืชสำหรับผัดและทอดไข่</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>ทอดไข่ในน้ำมันร้อนจัดให้ฟูกรอบ แล้วตักพักไว้</li><li>ผัดพริกกับกระเทียมและหมูสับ ปรุงด้วยซอสคลิกจนหมูสุกและหอม</li><li>ใส่ข้าวสวยแล้วผัดไฟแรง คลุกให้ซอสเคลือบทั่ว จากนั้นใส่ใบกะเพรา</li><li>ตักข้าวผัดกะเพราใส่จาน แล้วโปะด้วยไข่ทอดขอบกรอบ</li></ol></section></div></article>
+<article class="menu" id="menu-9" aria-labelledby="menu-9-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-9-title">กุ้งผัดซอสคลิก</h2><p>สูตรกุ้งเด้งฉ่ำซอส</p></div>
+<img class="dish" src="./menu-assets/dish-09.webp" width="850" height="849" alt="กุ้งผัดซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>ส่วนผสม</h3><ul><li>กุ้งสด 200–250 กรัม</li><li>ซอสคลิก 2 ช้อนโต๊ะ</li><li>กระเทียมสับ 1 ช้อนโต๊ะ</li><li>หอมหัวใหญ่ 1/4 หัว</li><li>ต้นหอมหรือขึ้นฉ่าย</li><li>น้ำสะอาดหรือสต็อก 2 ช้อนโต๊ะ</li><li>น้ำมันพืช</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>จี่กุ้งไฟแรงจนเกือบสุก แล้วพักไว้</li><li>เจียวกระเทียมและหอมหัวใหญ่ให้หอม</li><li>เติมซอสคลิกและน้ำสะอาดหรือสต็อก เคี่ยวให้ข้น</li><li>นำกุ้งลงคลุกเร็ว ๆ 10–15 วินาที</li><li>โรยต้นหอมหรือขึ้นฉ่าย พร้อมเสิร์ฟ</li></ol></section></div></article>
+<article class="menu" id="menu-10" aria-labelledby="menu-10-title">
+<div class="hero"><div class="menu-title"><h2 id="menu-10-title">ไข่ดาวคลุกซอสคลิก</h2><p>สูตรอร่อยไวใน 2 นาที</p></div>
+<img class="dish" src="./menu-assets/dish-10.webp" width="836" height="850" alt="ไข่ดาวคลุกซอสคลิก" loading="lazy" decoding="async"></div>
+<div class="recipe"><section class="ingredients"><h3>ส่วนผสม</h3><ul><li>ไข่ไก่ 2 ฟอง</li><li>ซอสคลิก 1.5 ช้อนโต๊ะ</li><li>ต้นหอมซอย</li><li>น้ำมันพืช</li><li>พริกขี้หนูซอยตามชอบ</li><li>ข้าวสวยร้อน ๆ สำหรับเสิร์ฟ (ระบุไว้ในวิธีทำ)</li></ul></section>
+<section class="steps"><h3>วิธีทำ</h3><ol><li>ทอดไข่ดาวตามชอบ แล้วพักไว้</li><li>เคี่ยวซอสคลิกด้วยไฟอ่อนจนเดือดปุด ๆ</li><li>คลุกไข่ดาวกับซอส หรือราดซอสบนไข่ดาว</li><li>วางไข่ดาวบนข้าวสวยร้อน ๆ โรยต้นหอม พร้อมทาน</li></ol></section></div></article></main>
+<footer><a class="pdf" href="./CLIK_Sauce_10_Recipes.pdf" download>ดาวน์โหลด PDF</a></footer>
+</div></body></html>
